@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luis Cruz Govindapillai – Automation Engineer</title>
+<meta name="description" content="Luis Cruz Govindapillai – automation engineer and M.Sc. Automation &amp; Control student at RPTU Kaiserslautern. PLC programming with Beckhoff TwinCAT 3, testing and commissioning, EtherCAT and Modbus, control engineering.">
+<meta property="og:title" content="Luis Cruz Govindapillai – Automation Engineer">
+<meta property="og:description" content="PLC programming with Beckhoff TwinCAT 3, testing and commissioning, and control engineering. Open to working-student roles.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#080d12;--bg2:#0c141b;--ink:#eef3f6;--mute:#93a5ae;--acc:#ff7a59;--teal:#6fd6cc;--line:rgba(255,255,255,.09);--card:rgba(255,255,255,.035)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Sora,"Segoe UI",sans-serif;line-height:1.08;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(32px,4.8vw,52px);font-weight:700;margin-bottom:20px}
+h3{font-size:20px;font-weight:600}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+section{padding:96px 0;position:relative}
+.lead{color:var(--mute);max-width:64ch}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+.rv{transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}.anim .rv:not(.in){opacity:0;transform:translateY(40px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.anim .rv:not(.in){opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<style>
+#bar{position:fixed;left:0;top:0;height:3px;width:100%;background:linear-gradient(90deg,var(--teal),var(--acc));transform-origin:0 50%;transform:scaleX(0);z-index:10}
+nav{position:fixed;top:0;left:0;right:0;z-index:9;transition:background .4s,backdrop-filter .4s,border-color .4s;border-bottom:1px solid transparent}
+nav.lift{background:rgba(8,13,18,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line)}
+nav .wrap{display:flex;align-items:center;gap:16px;min-height:64px;flex-wrap:wrap}
+nav b{font-family:Sora,sans-serif;font-size:18px;font-weight:700;margin-right:auto}
+nav b i{font-style:normal;color:var(--acc)}
+nav .links{display:flex;gap:2px;overflow-x:auto;flex-wrap:nowrap}
+nav .links a{flex:none;text-decoration:none;padding:8px 12px;margin:6px 0;font-weight:500;font-size:15px;white-space:nowrap;border-radius:999px;color:#c2ced4;transition:background .25s,color .25s}
+nav .links a:hover,nav .links a.on{background:rgba(255,255,255,.08);color:#fff}
+nav .links a.li{border:1px solid rgba(255,255,255,.22);color:#fff;margin-left:6px}
+nav .links a:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+@media(max-width:760px){nav b{width:100%;padding-top:12px}nav .wrap{gap:0}}
+</style>
+<div id="bar"></div>
+<nav id="nav">
+  <div class="wrap">
+    <b>Luis Cruz Govindapillai<i>.</i></b>
+    <div class="links">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#videos">Videos</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a><a class="li" href="https://www.linkedin.com/in/luiscruzgovindapillai" target="_blank" rel="noopener">LinkedIn ↗</a>
+    </div>
+  </div>
+</nav>
+
+<style>
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;overflow:hidden;background:radial-gradient(1200px 700px at 75% 30%,rgba(111,214,204,.10),transparent 60%),radial-gradient(900px 600px at 10% 90%,rgba(255,122,89,.08),transparent 60%),var(--bg)}
+.sky{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero .wrap{position:relative;width:100%;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:48px;align-items:center;padding-top:110px;padding-bottom:70px}
+.hello{display:inline-flex;align-items:center;gap:10px;color:#c9d6dc;font-weight:500;margin-bottom:18px;padding:6px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.03)}
+.hello::before{content:"";width:8px;height:8px;border-radius:50%;background:#3ddc97;box-shadow:0 0 0 0 rgba(61,220,151,.6);animation:ping 2s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(61,220,151,0)}100%{box-shadow:0 0 0 0 rgba(61,220,151,0)}}
+.hero h1{font-size:clamp(42px,6.6vw,88px);font-weight:800;letter-spacing:-.03em}
+.hero h1 span{display:inline-block;animation:rise 1s cubic-bezier(.2,.7,.2,1) both}
+.hero h1 span:nth-child(2){animation-delay:.12s}.hero h1 span:nth-child(3){animation-delay:.24s}
+@keyframes rise{from{opacity:0;transform:translateY(60%)}}
+.role{font-size:clamp(17px,2vw,20px);margin:22px 0 6px;color:#b6c4ca;max-width:40ch}
+.rot{display:block;font-family:Sora,sans-serif;font-size:clamp(20px,2.4vw,27px);font-weight:600;margin:10px 0 30px;min-height:1.3em}
+.rot span{color:var(--acc);transition:opacity .35s,transform .35s;display:inline-block}
+.rot span.out{opacity:0;transform:translateY(-10px)}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;font-weight:600;text-decoration:none;transition:transform .25s,box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-2px)}
+.btn.solid{background:var(--acc);color:#14090a;box-shadow:0 10px 30px rgba(255,122,89,.3)}
+.btn.solid:hover{box-shadow:0 14px 40px rgba(255,122,89,.45)}
+.btn.ghost{border:1px solid rgba(255,255,255,.25);color:#fff;background:rgba(255,255,255,.03)}
+.btn.ghost:hover{background:rgba(255,255,255,.08)}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:44px}
+.figs div{border-top:1px solid var(--line);padding-top:16px}
+.figs strong{display:block;font-family:Sora,sans-serif;font-size:clamp(26px,3.4vw,40px);font-weight:700;line-height:1}
+.figs span{font-size:14px;color:var(--mute)}
+.shot{position:relative;perspective:1000px}
+.card3d{position:relative;border-radius:26px;transform-style:preserve-3d;transition:transform .2s ease-out;will-change:transform}
+.card3d::before{content:"";position:absolute;inset:-2px;border-radius:28px;background:conic-gradient(from var(--a,0deg),rgba(111,214,204,.0),rgba(111,214,204,.8),rgba(255,122,89,.8),rgba(111,214,204,.0) 60%);animation:spin 6s linear infinite;filter:blur(1px)}
+@property --a{syntax:"<angle>";inherits:false;initial-value:0deg}
+@keyframes spin{to{--a:360deg}}
+.card3d .frame{position:relative;border-radius:26px;overflow:hidden;background:#000}
+.slides{aspect-ratio:4/3}
+.slide{position:absolute;inset:0;margin:0;opacity:0;transition:opacity 1.1s ease}
+.slide.on{opacity:1}
+.slide img{display:block;width:100%;height:100%;object-fit:cover;filter:saturate(.92) contrast(1.05)}
+.slide.on img{animation:kb 6s ease-out both}
+@keyframes kb{from{transform:scale(1.14) translateX(1.5%)}to{transform:scale(1.02)}}
+.slide::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,13,18,.35),transparent 22%,transparent 55%,rgba(8,13,18,.85))}
+.slide figcaption{position:absolute;left:20px;right:20px;bottom:18px;z-index:2;transform:translateY(12px);opacity:0;transition:transform .8s .3s,opacity .8s .3s}
+.slide.on figcaption{transform:none;opacity:1}
+.slide figcaption b{display:block;font-family:Sora,sans-serif;font-size:clamp(17px,1.8vw,21px);font-weight:600}
+.slide figcaption span{font-size:14px;color:#ffb39f}
+.segs{position:absolute;left:16px;right:16px;top:14px;z-index:3;display:flex;gap:6px}
+.segs i{flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,.28);overflow:hidden;position:relative}
+.segs i::after{content:"";position:absolute;inset:0;background:#fff;transform-origin:0 50%;transform:scaleX(0)}
+.segs i.done::after{transform:scaleX(1)}
+.segs i.on::after{animation:seg 5s linear forwards}
+.shot.paused .segs i.on::after{animation-play-state:paused}
+@keyframes seg{to{transform:scaleX(1)}}
+.sctl{display:flex;align-items:center;justify-content:flex-end;gap:12px;margin-top:16px;color:var(--mute);font-size:14px}
+.sctl button{width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.04);color:#fff;font-size:18px;cursor:pointer;transition:background .25s}
+.sctl button:hover{background:rgba(255,255,255,.12)}
+.sctl button:focus-visible,.shot:focus-visible{outline:2px solid var(--acc);outline-offset:4px}
+.scroll-hint{position:absolute;left:50%;bottom:20px;width:24px;height:38px;margin-left:-12px;border:2px solid rgba(255,255,255,.3);border-radius:14px}
+.scroll-hint::after{content:"";position:absolute;left:50%;top:7px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:#fff;animation:wheel 1.8s infinite}
+@keyframes wheel{to{transform:translateY(12px);opacity:0}}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr);padding-top:130px}.scroll-hint{display:none}}
+@media (prefers-reduced-motion:reduce){.segs i.on::after{transform:scaleX(1)}}
+</style>
+<header class="hero" id="top">
+  <canvas class="sky" id="sky" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div>
+      <span class="hello">Open to working-student roles</span>
+      <h1><span>Luis</span> <span>Cruz</span> <span>Govindapillai</span></h1>
+      <p class="role">Automation engineer and M.Sc. student in Automation &amp; Control at RPTU Kaiserslautern.</p>
+      <span class="rot" aria-live="polite">I work on <span id="rot">PLC programming with TwinCAT 3</span></span>
+      <div class="cta">
+        <a class="btn solid" href="#videos">Watch the systems</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/luiscruzgovindapillai" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a class="btn ghost" href="#contact">Contact</a>
+      </div>
+      <div class="figs">
+        <div><strong data-n="3" data-s="+ yrs">3+ yrs</strong><span>industrial automation in product development &amp; service</span></div>
+        <div><strong data-n="8" data-s=" months">8 months</strong><span>on-site installation project in Bangladesh</span></div>
+        <div><strong data-n="9.04" data-d="2">9.04</strong><span>bachelor's CGPA out of 10, plus 2 conference papers</span></div>
+      </div>
+    </div>
+    <div class="shot" id="shot" tabindex="0" aria-roledescription="slideshow" aria-label="Systems I worked on">
+      <div class="card3d" id="card3d">
+        <div class="frame slides" id="slides">
+          <div class="segs" id="segs"><i class="on"></i><i></i><i></i><i></i></div>
+          <figure class="slide on"><img src="https://i.ytimg.com/vi/mFvswEPvxKI/maxresdefault.jpg" alt="ConeFlo overhead cone transport system with blue carriers in a textile mill"><figcaption><b>ConeFlo cone transport system</b><span>My project · 2024–2025</span></figcaption></figure>
+          <figure class="slide"><img src="https://i.ytimg.com/vi/Yhe3o3zEKBo/maxresdefault.jpg" alt="Roving bobbins moving on an overhead rail between spinning machines" loading="lazy"><figcaption><b>Roving bobbin transport (iABTS)</b><span>Installation &amp; commissioning</span></figcaption></figure>
+          <figure class="slide"><img src="https://i.ytimg.com/vi/XVTfMifrpOU/maxresdefault.jpg" alt="Bobbins with blue holders hanging from a Cruzoe transport rail" loading="lazy"><figcaption><b>Intelligent Bobbin Transport system</b><span>Installation &amp; commissioning</span></figcaption></figure>
+          <figure class="slide"><img src="https://i.ytimg.com/vi/pjVmtti7nT0/maxresdefault.jpg" alt="Cruzoe Innotek trade fair stand showing the cone transport system" loading="lazy"><figcaption><b>ConeFlo at Texfair 2024</b><span>The cone transport system on show</span></figcaption></figure>
+        </div>
+      </div>
+      <div class="sctl"><button type="button" id="sprev" aria-label="Previous picture">‹</button><span id="scount">1 / 4</span><button type="button" id="snext" aria-label="Next picture">›</button></div>
+    </div>
+  </div>
+  <div class="scroll-hint" aria-hidden="true"></div>
+</header>
+
+<style>
+.ticker{border-block:1px solid var(--line);background:var(--bg2);overflow:hidden;padding:18px 0}
+.ticker .run{display:flex;width:max-content;animation:tick 38s linear infinite}
+.ticker:hover .run{animation-play-state:paused}
+.ticker ul{display:flex;gap:0;margin:0;padding:0;list-style:none}
+.ticker li{font-family:Sora,sans-serif;font-size:clamp(18px,2.2vw,24px);font-weight:600;white-space:nowrap;color:#d6e0e4;padding:0 26px;display:flex;align-items:center;gap:26px}
+.ticker li::after{content:"";width:7px;height:7px;border-radius:50%;background:var(--acc)}
+@keyframes tick{to{transform:translateX(-50%)}}
+</style>
+<div class="ticker" aria-label="Key skills">
+  <div class="run">
+    <ul><li>Beckhoff TwinCAT 3</li><li>Structured Text</li><li>EtherCAT</li><li>Modbus</li><li>Commissioning</li><li>Troubleshooting</li><li>Servo drives</li><li>Model predictive control</li><li>Technical documentation</li><li>AutoCAD &amp; SolidWorks</li></ul>
+    <ul aria-hidden="true"><li>Beckhoff TwinCAT 3</li><li>Structured Text</li><li>EtherCAT</li><li>Modbus</li><li>Commissioning</li><li>Troubleshooting</li><li>Servo drives</li><li>Model predictive control</li><li>Technical documentation</li><li>AutoCAD &amp; SolidWorks</li></ul>
+  </div>
+</div>
+
+<style>
+#about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:56px;align-items:start}
+.me-card{display:flex;flex-direction:column;align-items:flex-start;gap:18px}
+.ring{position:relative;width:min(240px,62vw);aspect-ratio:1;border-radius:50%;padding:5px;background:conic-gradient(from var(--a,0deg),var(--teal),var(--acc),var(--teal));animation:spin 8s linear infinite;box-shadow:0 0 60px rgba(111,214,204,.18)}
+.ring img{display:block;width:100%;height:100%;border-radius:50%;object-fit:cover;border:5px solid var(--bg);background:#fff}
+.me-card h3{font-size:24px;margin-bottom:4px}
+.me-card p{margin:0 0 8px!important;color:var(--mute)!important}
+.me-card a{color:var(--acc);font-weight:600;text-decoration:none}
+.me-card a:hover{text-decoration:underline}
+#about p{margin:0 0 16px;color:#c7d3d8}
+#about p b{color:#fff}
+.looking{margin-top:30px;border-radius:22px;padding:24px;background:linear-gradient(135deg,rgba(255,122,89,.14),rgba(111,214,204,.08));border:1px solid rgba(255,122,89,.25)}
+.looking h3{margin-bottom:8px}
+.looking p{margin:0!important}
+@media(max-width:860px){#about .wrap{grid-template-columns:minmax(0,1fr);gap:20px}}
+</style>
+<section id="about">
+  <div class="wrap">
+    <div class="rv">
+      <div class="me-card">
+        <div class="ring"><img src="data:image/jpeg;base64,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" alt="Portrait of Luis Cruz Govindapillai"></div>
+        <div>
+          <h3>Luis Cruz Govindapillai</h3>
+          <p>Automation engineer · Kaiserslautern, Germany</p>
+          <a href="https://www.linkedin.com/in/luiscruzgovindapillai" target="_blank" rel="noopener">LinkedIn profile ↗</a>
+        </div>
+      </div>
+      <div class="looking">
+        <h3>Looking for</h3>
+        <p>A working-student position in PLC programming, commissioning or control engineering, up to 20 hours a week alongside my master's.</p>
+      </div>
+    </div>
+    <div class="rv">
+      <h2>From the factory floor to control theory</h2>
+      <p>I'm an Electronics and Communication engineer with more than three years of hands-on industry experience at <b>Cruzoe Innotek</b>, a builder of intelligent transport and automation systems for textile mills. There I programmed PLCs in Beckhoff TwinCAT 3, worked on the installation and commissioning of the Intelligent Bobbin Transport system, supported assembly and testing, and worked as a service engineer on customer sites.</p>
+      <p>I trained service engineers, wrote technical documentation, coordinated suppliers and spent eight months on site in Bangladesh, taking an installation through to handover. I like working with customers and keep a customer-first mindset.</p>
+      <p>Since October 2025 I've been studying for an <b>M.Sc. in Automation &amp; Control</b> at RPTU Kaiserslautern-Landau, majoring in Connected Automation Systems, to add control engineering and industrial networking to my practical background.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+#skills{background:var(--bg2)}
+.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.glow{position:relative;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px;overflow:hidden;transition:transform .35s,border-color .35s}
+.glow::before{content:"";position:absolute;inset:0;background:radial-gradient(380px circle at var(--x,50%) var(--y,0%),rgba(255,122,89,.13),transparent 45%);opacity:0;transition:opacity .35s;pointer-events:none}
+.glow:hover{transform:translateY(-4px);border-color:rgba(255,255,255,.18)}
+.glow:hover::before{opacity:1}
+.glow h3{margin-bottom:14px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.tags li{border:1px solid var(--line);background:rgba(255,255,255,.03);border-radius:999px;padding:5px 12px;font-size:15px;color:#d3dde1}
+.glow.main{grid-column:span 2;background:linear-gradient(135deg,rgba(111,214,204,.12),rgba(255,255,255,.03))}
+.glow.wide{grid-column:span 2}
+@media(max-width:860px){.skills{grid-template-columns:minmax(0,1fr)}.glow.main,.glow.wide{grid-column:auto}}
+</style>
+<section id="skills">
+  <div class="wrap">
+    <h2 class="rv">Skills</h2>
+    <div class="skills">
+      <div class="glow main rv">
+        <h3>PLC programming &amp; automation</h3>
+        <ul class="tags"><li>Beckhoff TwinCAT 3</li><li>IEC 61131-3 Structured Text</li><li>Servo drives</li><li>Function testing</li><li>Troubleshooting</li><li>Commissioning</li><li>Industrial PC control</li><li>Production workflow planning</li></ul>
+      </div>
+      <div class="glow rv">
+        <h3>Industrial communication</h3>
+        <ul class="tags"><li>EtherCAT</li><li>Modbus</li><li>Industrial bus systems</li></ul>
+      </div>
+      <div class="glow rv">
+        <h3>Electrical</h3>
+        <ul class="tags"><li>Electrical panel assembly</li><li>Wiring</li><li>Panel troubleshooting</li><li>Safety standards</li></ul>
+      </div>
+      <div class="glow rv">
+        <h3>Control engineering</h3>
+        <ul class="tags"><li>Model predictive control</li><li>Optimal control</li><li>System identification</li><li>Nonlinear control</li><li>PLECS simulation</li></ul>
+      </div>
+      <div class="glow rv">
+        <h3>Tools</h3>
+        <ul class="tags"><li>AutoCAD</li><li>SolidWorks</li><li>Microsoft Excel</li><li>Word</li><li>PowerPoint</li><li>Outlook</li></ul>
+      </div>
+      <div class="glow wide rv">
+        <h3>Working with people</h3>
+        <ul class="tags"><li>Training service engineers</li><li>Technical documentation</li><li>Supplier coordination</li><li>Customer-first mindset</li><li>Lead development</li><li>On-site customer work</li></ul>
+      </div>
+      <div class="glow rv">
+        <h3>Languages</h3>
+        <ul class="tags"><li>English · C2</li><li>German · A2</li><li>Tamil · native</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.tl{position:relative;display:grid;gap:30px;padding-left:34px}
+.tl::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.tl .fill{position:absolute;left:8px;top:6px;width:2px;height:0;background:linear-gradient(var(--teal),var(--acc))}
+.job{position:relative;display:grid;grid-template-columns:minmax(0,210px) minmax(0,1fr);gap:28px}
+.job::before{content:"";position:absolute;left:-34px;top:6px;width:18px;height:18px;border-radius:50%;background:var(--bg);border:3px solid var(--acc);box-shadow:0 0 18px rgba(255,122,89,.5)}
+.job.minor::before{border-color:var(--teal);box-shadow:0 0 18px rgba(111,214,204,.4)}
+.job .when{font-family:Sora,sans-serif;font-size:22px;font-weight:700}
+.job .where{color:var(--mute);font-size:15px}
+.job h3{margin-bottom:4px;font-size:22px}
+.job ul{margin:12px 0 0;padding-left:20px;color:#c7d3d8}
+.job li{margin-bottom:6px}
+.job li b{color:#fff}
+@media(max-width:700px){.job{grid-template-columns:minmax(0,1fr);gap:6px}}
+</style>
+<section id="experience">
+  <div class="wrap">
+    <h2 class="rv">Experience</h2>
+    <div class="tl" id="tl">
+      <div class="fill" id="tlfill"></div>
+      <article class="job rv">
+        <div><div class="when">2022 – 2025</div><div class="where">Coimbatore, India · Jun 2022 – Sep 2025</div></div>
+        <div>
+          <h3>Product Development Engineer, Cruzoe Innotek</h3>
+          <div class="where">Developing prototypes, testing and training service engineers · also worked as service engineer</div>
+          <ul>
+            <li>Worked on the <b>installation and commissioning</b> of the Intelligent Bobbin Transport system at customer mills.</li>
+            <li>Supported <b>assembly, testing and commissioning</b> of automated production systems for the textile industry.</li>
+            <li>Took part in an <b>8-month on-site installation project in Bangladesh</b>, ensuring a smooth handover to operations.</li>
+            <li>Performed system testing, troubleshooting and documentation, and trained service engineers.</li>
+            <li>Helped plan and organise production workflows, coordinated with technicians during installations and supported supplier coordination for electrical and mechanical parts.</li>
+          </ul>
+        </div>
+      </article>
+      <article class="job minor rv">
+        <div><div class="when">Internship</div><div class="where">Podanur, India</div></div>
+        <div>
+          <h3>Signal &amp; Telecommunication Workshop, Indian Railways</h3>
+          <ul>
+            <li>Assisted with electrical panel assembly, wiring and testing of electromechanical systems used in railway signalling, following safety standards and documentation procedures.</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+#videos{background:var(--bg2);overflow:hidden}
+.vhead{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
+.vids{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 2px 18px;margin-top:30px;scrollbar-width:thin}
+.vid{flex:0 0 min(380px,84%);scroll-snap-align:start;text-decoration:none;color:#fff;background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;transition:transform .35s,border-color .35s}
+.vid:hover{transform:translateY(-6px);border-color:rgba(255,122,89,.45)}
+.vid:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.thumb{position:relative;aspect-ratio:16/9;background:#000;overflow:hidden}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .7s}
+.vid:hover .thumb img{transform:scale(1.08)}
+.thumb .play{position:absolute;left:50%;top:50%;width:60px;height:60px;margin:-30px 0 0 -30px;border-radius:50%;background:rgba(255,255,255,.16);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.4);display:grid;place-items:center;transition:background .3s,transform .3s}
+.vid:hover .play{background:var(--acc);transform:scale(1.08)}
+.thumb .play::after{content:"";border-left:18px solid #fff;border-top:11px solid transparent;border-bottom:11px solid transparent;margin-left:5px}
+.thumb .dur{position:absolute;right:10px;bottom:10px;background:rgba(0,0,0,.7);font-size:13px;padding:2px 8px;border-radius:6px}
+.vid .txt{padding:18px 20px 22px}
+.vid h3{font-size:19px;margin-bottom:8px}
+.vid p{margin:0;color:var(--mute);font-size:15px}
+.vid .mine{display:inline-block;margin-top:12px;background:rgba(255,122,89,.15);border:1px solid rgba(255,122,89,.5);color:#ffb39f;font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px}
+.vnav{display:flex;gap:10px}
+.vnav button{width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.03);color:#fff;font-size:20px;cursor:pointer;transition:background .25s}
+.vnav button:hover{background:rgba(255,255,255,.1)}
+.vnav button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.credit{font-size:14px;color:var(--mute);margin-top:6px}
+</style>
+<section id="videos">
+  <div class="wrap">
+    <div class="vhead rv">
+      <div>
+        <h2>Systems in action</h2>
+        <p class="lead">Videos from the Cruzoe Innotek YouTube channel, showing the textile automation systems built by the company I worked for from 2022 to 2025. The ones with an orange label are projects I worked on. Each video opens on YouTube.</p>
+      </div>
+      <div class="vnav"><button type="button" id="prev" aria-label="Previous video">‹</button><button type="button" id="next" aria-label="Next video">›</button></div>
+    </div>
+    <div class="vids rv" id="vids" tabindex="0" aria-label="Videos, scroll sideways">
+      <a class="vid" href="https://www.youtube.com/watch?v=mFvswEPvxKI" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/mFvswEPvxKI/maxresdefault.jpg" alt="ConeFlo overhead cone transport with blue carriers"><span class="play"></span><span class="dur">2:09</span></div>
+        <div class="txt"><h3>ConeFlo – automatic transfer system for cones &amp; cheese</h3><p>Overhead cone transport for yarn packages, with weight-based inspection.</p><span class="mine">My project · 2024–2025</span></div>
+      </a>
+      <a class="vid" href="https://www.youtube.com/watch?v=Yhe3o3zEKBo" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/Yhe3o3zEKBo/maxresdefault.jpg" alt="Roving bobbins moving on an overhead rail in a spinning mill"><span class="play"></span><span class="dur">2:42</span></div>
+        <div class="txt"><h3>Intelligent Automatic Roving Bobbin Transport System (iABTS)</h3><p>Moves roving bobbins automatically between machines in a spinning mill.</p><span class="mine">I worked on installation &amp; commissioning</span></div>
+      </a>
+      <a class="vid" href="https://www.youtube.com/watch?v=pjVmtti7nT0" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/pjVmtti7nT0/maxresdefault.jpg" alt="Cruzoe Innotek trade fair stand with the cone transport system"><span class="play"></span><span class="dur">0:23</span></div>
+        <div class="txt"><h3>ConeFlo &amp; SpotCone PRO at Texfair 2024</h3><p>The cone transport system on show at the Texfair 2024 trade fair.</p></div>
+      </a>
+      <a class="vid" href="https://www.youtube.com/watch?v=K5ahOQgLVEI" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/K5ahOQgLVEI/maxresdefault.jpg" alt="Automatic roving stripper machine in a mill"><span class="play"></span><span class="dur">1:00</span></div>
+        <div class="txt"><h3>Automatic Roving Stripper</h3><p>Strips leftover roving from bobbins automatically.</p></div>
+      </a>
+      <a class="vid" href="https://www.youtube.com/watch?v=XVTfMifrpOU" target="_blank" rel="noopener">
+        <div class="thumb"><img src="https://i.ytimg.com/vi/XVTfMifrpOU/maxresdefault.jpg" alt="Bobbins with blue holders hanging from a Cruzoe rail"><span class="play"></span><span class="dur">1:18</span></div>
+        <div class="txt"><h3>Intelligent Automatic Bobbin Transport System</h3><p>An earlier Cruzoe Innotek bobbin transport system.</p></div>
+      </a>
+    </div>
+    <p class="credit">Videos © Cruzoe Innotek. <a href="https://www.youtube.com/@cruzoeinnotek8305/videos" target="_blank" rel="noopener">See the full channel</a>.</p>
+  </div>
+</section>
+
+<style>
+.projs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.projs .glow .meta{color:var(--acc);font-weight:600;font-size:14px;margin-bottom:8px}
+.projs .glow h3{margin-bottom:10px;font-size:22px}
+.projs .glow p{margin:0;color:var(--mute)}
+@media(max-width:760px){.projs{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="projects">
+  <div class="wrap">
+    <h2 class="rv">Projects</h2>
+    <div class="projs">
+      <div class="glow rv"><div class="meta">Cruzoe Innotek · Dec 2024 – Mar 2025</div><h3>ConeFlo – Intelligent Cone Transport System</h3><p>Supported development of an automated material transport system for production lines, integrating weight-based inspection for quality compliance, with a focus on reliability, speed and workflow efficiency.</p></div>
+      <div class="glow rv"><div class="meta">Cruzoe Innotek · Mar 2024 – Sep 2025</div><h3>Intelli-ConePack – Automatic Cone Packing System</h3><p>Helped implement an automated packing system based on weight classification, improving consistency and reducing manual handling.</p></div>
+      <div class="glow rv"><div class="meta">Cruzoe Innotek</div><h3>Intelligent Bobbin Transport system</h3><p>Installation and commissioning of the overhead bobbin transport system that moves roving bobbins between machines in spinning mills.</p></div>
+      <div class="glow rv"><div class="meta">RPTU Kaiserslautern · Winter 2026/27</div><h3>CAS Project Lab – nonlinear converter control</h3><p>Team leader. Designing an adaptive sliding-mode controller for a DC-DC converter: PLECS simulation, controller design and implementation, and code generation for the lab hardware.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+#education{background:var(--bg2)}
+.edu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.edu .meta{color:var(--mute);font-size:15px;margin:8px 0 14px}
+.big{font-family:Sora,sans-serif;font-size:46px;font-weight:800;line-height:1;color:var(--acc)}
+.big small{font-size:17px;color:var(--mute);font-weight:500}
+.pubs{margin-top:40px}
+.pubs h3{margin-bottom:16px;font-size:26px}
+.pub{border-left:3px solid var(--acc);padding:4px 0 4px 18px;margin-bottom:16px}
+.pub span{color:var(--mute);font-size:15px}
+@media(max-width:760px){.edu{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="education">
+  <div class="wrap">
+    <h2 class="rv">Education</h2>
+    <div class="edu">
+      <div class="glow rv">
+        <h3>M.Sc. Automation and Control</h3>
+        <div class="meta">RPTU Kaiserslautern-Landau · since Oct 2025 · Major: Connected Automation Systems</div>
+        <ul class="tags"><li>Logic Control</li><li>Industrial Communication Networks</li><li>Applied Network &amp; Bus Technology</li><li>Model Predictive Control</li><li>Optimal Control</li><li>Modelling &amp; Identification</li><li>CAE in Control Engineering</li><li>ML in Control Engineering</li></ul>
+      </div>
+      <div class="glow rv">
+        <h3>B.E. Electronics and Communication Engineering</h3>
+        <div class="meta">Sri Krishna College of Engineering and Technology, Coimbatore · 2018 – 2022</div>
+        <div class="big">9.04 <small>/ 10 CGPA</small></div>
+        <p style="margin:14px 0 0;color:var(--mute)">Thesis: Industrial-PC-based automated store management system with EtherCAT real-time communication.</p>
+      </div>
+    </div>
+    <div class="pubs rv">
+      <h3>Publications</h3>
+      <div class="pub"><b>Industrial PC based Automated Store Management System</b><br><span>International Conference on Edge Computing and Applications (ICECAA), 2022 · automated storage and retrieval on an industrial PC with EtherCAT</span></div>
+      <div class="pub"><b>Face Recognition Door Lock System using Raspberry Pi</b><br><span>8th International Conference on Advanced Computing and Communication Systems (ICACCS), 2022 · hands-free access that works under different lighting</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+#contact{overflow:hidden;padding:120px 0;background:radial-gradient(900px 500px at 50% 100%,rgba(255,122,89,.12),transparent 65%),var(--bg)}
+#contact .sky{opacity:.7}
+#contact .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:center}
+#contact h2{font-size:clamp(36px,5.6vw,64px);font-weight:800}
+#contact p{color:#c0ccd2;max-width:50ch}
+.cbox{background:rgba(12,20,27,.7);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:22px;padding:26px;display:grid;gap:16px}
+.cbox div{font-size:14px;color:var(--mute)}
+.cbox strong{display:block;font-size:18px;color:#fff;overflow-wrap:anywhere;font-weight:600}
+.cbox a{text-decoration:none}
+.cbox a:hover strong{color:var(--acc)}
+@media(max-width:760px){#contact .wrap{grid-template-columns:minmax(0,1fr)}}
+footer{padding:24px 0;font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
+</style>
+<section id="contact">
+  <canvas class="sky" id="sky2" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div class="rv">
+      <h2>Let's talk automation</h2>
+      <p>I'm available for working-student roles in PLC programming, commissioning and control engineering. Send me a message or connect on LinkedIn and I'll share my full CV.</p>
+      <div class="cta"><a class="btn solid" href="mailto:luiscruzg2000@gmail.com">Email me</a><a class="btn ghost" href="https://www.linkedin.com/in/luiscruzgovindapillai" target="_blank" rel="noopener">Connect on LinkedIn ↗</a></div>
+    </div>
+    <div class="cbox rv">
+      <div>Email<strong>luiscruzg2000@gmail.com</strong></div>
+      <a href="https://www.linkedin.com/in/luiscruzgovindapillai" target="_blank" rel="noopener"><div>LinkedIn<strong>linkedin.com/in/luiscruzgovindapillai</strong></div></a>
+      <div>Based in<strong>Kaiserslautern, Germany</strong></div>
+      <div>Languages<strong>English C2 · German A2 · Tamil</strong></div>
+    </div>
+  </div>
+</section>
+<footer><div class="wrap">© Luis Cruz Govindapillai · Videos and machine images © Cruzoe Innotek</div></footer>
+
+<script>
+{
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const fine = matchMedia('(pointer: fine)').matches;
+
+  // constellation: drifting dots joined by lines, drawn toward the pointer
+  function sky(canvas, density) {
+    const ctx = canvas.getContext('2d');
+    let w = 0, h = 0, dots = [], run = false, raf = 0;
+    const mouse = {x: -9999, y: -9999};
+    const build = () => {
+      const r = canvas.getBoundingClientRect(), dpr = Math.min(devicePixelRatio || 1, 2);
+      w = r.width; h = r.height;
+      canvas.width = w * dpr; canvas.height = h * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      const n = Math.min(140, Math.max(30, Math.round(w * h / density)));
+      dots = Array.from({length: n}, () => ({
+        x: Math.random() * w, y: Math.random() * h,
+        vx: (Math.random() - .5) * .35, vy: (Math.random() - .5) * .35,
+        r: Math.random() * 1.6 + .6, hot: Math.random() < .12
+      }));
+      draw();
+    };
+    const draw = () => {
+      ctx.clearRect(0, 0, w, h);
+      const link = Math.min(150, Math.max(100, w / 10));
+      for (const d of dots) {
+        if (!still) {
+          d.x += d.vx; d.y += d.vy;
+          if (d.x < 0 || d.x > w) d.vx *= -1;
+          if (d.y < 0 || d.y > h) d.vy *= -1;
+          const mx = d.x - mouse.x, my = d.y - mouse.y, md = Math.hypot(mx, my);
+          if (md < 140 && md > 0) { d.x += mx / md * .6; d.y += my / md * .6; }
+        }
+      }
+      for (let i = 0; i < dots.length; i++) {
+        const a = dots[i];
+        for (let j = i + 1; j < dots.length; j++) {
+          const b = dots[j], dist = Math.hypot(a.x - b.x, a.y - b.y);
+          if (dist < link) {
+            ctx.strokeStyle = `rgba(111,214,204,${(1 - dist / link) * .35})`;
+            ctx.lineWidth = 1;
+            ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+          }
+        }
+        const md = Math.hypot(a.x - mouse.x, a.y - mouse.y);
+        if (md < 200) {
+          ctx.strokeStyle = `rgba(255,122,89,${(1 - md / 200) * .55})`;
+          ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(mouse.x, mouse.y); ctx.stroke();
+        }
+      }
+      for (const d of dots) {
+        ctx.fillStyle = d.hot ? 'rgba(255,150,120,.95)' : 'rgba(205,240,236,.85)';
+        ctx.beginPath(); ctx.arc(d.x, d.y, d.hot ? d.r + .8 : d.r, 0, Math.PI * 2); ctx.fill();
+      }
+      if (run && !still) raf = requestAnimationFrame(draw);
+    };
+    const host = canvas.parentElement;
+    host.addEventListener('pointermove', e => {
+      const r = canvas.getBoundingClientRect();
+      mouse.x = e.clientX - r.left; mouse.y = e.clientY - r.top;
+      if (still) draw();
+    });
+    host.addEventListener('pointerleave', () => { mouse.x = mouse.y = -9999; if (still) draw(); });
+    const skyRO = new ResizeObserver(build); skyRO.observe(canvas);
+    const skyIO = new IntersectionObserver(es => {
+      const on = es[0].isIntersecting && !document.hidden;
+      if (on && !run) { run = true; if (!still) raf = requestAnimationFrame(draw); }
+      if (!on) { run = false; cancelAnimationFrame(raf); }
+    });
+    skyIO.observe(canvas);
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) { run = false; cancelAnimationFrame(raf); }
+    });
+  }
+  sky(document.getElementById('sky'), 9000);
+  sky(document.getElementById('sky2'), 12000);
+
+  // 3D tilt on the hero picture
+  const shot = document.getElementById('shot'), card = document.getElementById('card3d');
+  if (fine && !still) {
+    shot.addEventListener('pointermove', e => {
+      const r = shot.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+      card.style.transform = `rotateY(${x * 14}deg) rotateX(${-y * 14}deg)`;
+    });
+    shot.addEventListener('pointerleave', () => { card.style.transform = ''; });
+  }
+
+  // slideshow of the systems I worked on
+  const slides = [...document.querySelectorAll('#slides .slide')], segs = [...document.querySelectorAll('#segs i')];
+  const scount = document.getElementById('scount');
+  let si = 0, sTimer = 0;
+  const show = n => {
+    si = (n + slides.length) % slides.length;
+    slides.forEach((el, k) => el.classList.toggle('on', k === si));
+    segs.forEach((el, k) => {
+      el.classList.remove('on');
+      el.classList.toggle('done', k < si);
+    });
+    void segs[si].offsetWidth;
+    segs[si].classList.add('on');
+    scount.textContent = (si + 1) + ' / ' + slides.length;
+  };
+  const go = d => { show(si + d); restart(); };
+  const restart = () => { clearInterval(sTimer); if (!still && !shot.classList.contains('paused')) sTimer = setInterval(() => show(si + 1), 5000); };
+  document.getElementById('sprev').addEventListener('click', () => go(-1));
+  document.getElementById('snext').addEventListener('click', () => go(1));
+  shot.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight') { e.preventDefault(); go(1); }
+    if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1); }
+  });
+  shot.addEventListener('pointerenter', () => { shot.classList.add('paused'); clearInterval(sTimer); });
+  shot.addEventListener('pointerleave', () => { shot.classList.remove('paused'); restart(); });
+  let sx = null;
+  shot.addEventListener('pointerdown', e => { sx = e.clientX; });
+  shot.addEventListener('pointerup', e => { if (sx !== null && Math.abs(e.clientX - sx) > 40) go(e.clientX < sx ? 1 : -1); sx = null; });
+  show(0); restart();
+
+  // spotlight that follows the pointer on cards
+  document.querySelectorAll('.glow').forEach(el => el.addEventListener('pointermove', e => {
+    const r = el.getBoundingClientRect();
+    el.style.setProperty('--x', (e.clientX - r.left) + 'px');
+    el.style.setProperty('--y', (e.clientY - r.top) + 'px');
+  }));
+
+  // video row arrows and keys
+  const row = document.getElementById('vids');
+  const step = dir => {
+    const c = row.querySelector('.vid');
+    row.scrollBy({left: dir * (c ? c.getBoundingClientRect().width + 20 : 320), behavior: still ? 'auto' : 'smooth'});
+  };
+  document.getElementById('prev').addEventListener('click', () => step(-1));
+  document.getElementById('next').addEventListener('click', () => step(1));
+  row.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight') { e.preventDefault(); step(1); }
+    if (e.key === 'ArrowLeft') { e.preventDefault(); step(-1); }
+  });
+
+  // nav glass, progress bar and timeline fill on scroll
+  const nav = document.getElementById('nav'), bar = document.getElementById('bar');
+  const tl = document.getElementById('tl'), fill = document.getElementById('tlfill');
+  const onScroll = () => {
+    nav.classList.toggle('lift', scrollY > 10);
+    const max = document.documentElement.scrollHeight - innerHeight;
+    bar.style.transform = `scaleX(${max > 0 ? scrollY / max : 0})`;
+    const r = tl.getBoundingClientRect(), k = Math.min(1, Math.max(0, (innerHeight * .7 - r.top) / r.height));
+    fill.style.height = (k * (r.height - 12)) + 'px';
+  };
+  addEventListener('scroll', onScroll, {passive: true});
+  onScroll();
+
+  // rotating focus line
+  const words = ['PLC programming with TwinCAT 3', 'testing and commissioning', 'EtherCAT and Modbus networks', 'control engineering', 'service on customer sites'];
+  const rot = document.getElementById('rot');
+  let wi = 0;
+  if (!still) setInterval(() => {
+    rot.classList.add('out');
+    setTimeout(() => { wi = (wi + 1) % words.length; rot.textContent = words[wi]; rot.classList.remove('out'); }, 350);
+  }, 2600);
+
+  // reveal on scroll, with a safety net
+  document.documentElement.classList.add('anim');
+  const reveal = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('in'); reveal.unobserve(e.target); }
+  }), {rootMargin: '0px 0px -8% 0px'});
+  document.querySelectorAll('.rv').forEach(el => reveal.observe(el));
+  setTimeout(() => document.querySelectorAll('.rv').forEach(el => el.classList.add('in')), 4000);
+
+  // count the hero figures up once
+  const count = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting || still) return;
+    const el = e.target, end = parseFloat(el.dataset.n), dec = +(el.dataset.d || 0), suf = el.dataset.s || '';
+    const t0 = performance.now();
+    const tick = t => {
+      const k = Math.min(1, (t - t0) / 1400), v = end * (1 - (1 - k) ** 3);
+      el.textContent = v.toFixed(dec) + suf;
+      if (k < 1) requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+    count.unobserve(el);
+  }));
+  document.querySelectorAll('[data-n]').forEach(el => count.observe(el));
+
+  // highlight the section in view
+  const links = [...document.querySelectorAll('nav .links a[href^="#"]')];
+  const spy = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id));
+  }), {rootMargin: '-45% 0px -50% 0px'});
+  document.querySelectorAll('section[id]').forEach(s => spy.observe(s));
+}
+</script>
+</body>
+</html>
